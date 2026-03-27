@@ -1,0 +1,57 @@
+D:/CE410_gemini/relu_layer.v {1 {vlog -work work -stats=none D:/CE410_gemini/relu_layer.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module relu_layer
+
+Top level modules:
+	relu_layer
+
+} {} {}} D:/CE410_gemini/maxpool_layer.v {1 {vlog -work work -stats=none D:/CE410_gemini/maxpool_layer.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module maxpool_layer
+
+Top level modules:
+	maxpool_layer
+
+} {} {}} D:/CE410_gemini/argmax_layer.v {1 {vlog -work work -stats=none D:/CE410_gemini/argmax_layer.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module argmax_layer
+
+Top level modules:
+	argmax_layer
+
+} {} {}} D:/CE410_gemini/cnn_top.v {1 {vlog -work work -stats=none D:/CE410_gemini/cnn_top.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module cnn_top
+
+Top level modules:
+	cnn_top
+
+} {} {}} D:/CE410_gemini/plate_controller.v {1 {vlog -work work -stats=none D:/CE410_gemini/plate_controller.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module plate_controller
+
+Top level modules:
+	plate_controller
+
+} {} {}} D:/CE410_gemini/fc_layer.v {1 {vlog -work work -stats=none {D:\CE410_gemini\fc_layer.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module fc_layer
+
+Top level modules:
+	fc_layer
+
+} {} {}} D:/CE410_gemini/plate_controller_tb.v {1 {vlog -work work -stats=none D:/CE410_gemini/plate_controller_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module plate_controller_tb
+
+Top level modules:
+	plate_controller_tb
+
+} {} {}} D:/CE410_gemini/conv_layer.v {1 {vlog -work work -stats=none {D:\CE410_gemini\conv_layer.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module conv_layer
+
+Top level modules:
+	conv_layer
+
+} {} {}}

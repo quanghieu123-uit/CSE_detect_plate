@@ -1,0 +1,178 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/CE410
+vargmax_layer
+Z0 !s110 1774497752
+!i10b 1
+!s100 aSeSmV7IUclWDm9jhH6?l3
+I96kCgDMFzc9@TEQ1OLnMF3
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 dD:/CE410_gemini
+w1774450701
+8D:/CE410_gemini/argmax_layer.v
+FD:/CE410_gemini/argmax_layer.v
+L0 3
+Z3 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z4 !s108 1774497752.000000
+!s107 D:/CE410_gemini/argmax_layer.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/CE410_gemini/argmax_layer.v|
+!i113 1
+Z5 o-work work
+Z6 tCvgOpt 0
+vcnn_top
+R0
+!i10b 1
+!s100 WZV4:;Xo@586e]Oi4UB_X3
+ITDfHfIDB:_BT6Qeg;8:[;2
+R1
+R2
+w1774450721
+8D:/CE410_gemini/cnn_top.v
+FD:/CE410_gemini/cnn_top.v
+L0 3
+R3
+r1
+!s85 0
+31
+R4
+!s107 D:/CE410_gemini/cnn_top.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/CE410_gemini/cnn_top.v|
+!i113 1
+R5
+R6
+vconv_layer
+!s110 1774499834
+!i10b 1
+!s100 hOV4?5MlZB7@fbWd7hQ6_0
+Ie5nmZ3W:2;mBG9OPEke@;0
+R1
+R2
+w1774499831
+8D:\CE410_gemini\conv_layer.v
+FD:\CE410_gemini\conv_layer.v
+L0 3
+R3
+r1
+!s85 0
+31
+!s108 1774499834.000000
+!s107 D:\CE410_gemini\conv_layer.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:\CE410_gemini\conv_layer.v|
+!i113 1
+R5
+R6
+vfc_layer
+!s110 1774499850
+!i10b 1
+!s100 I685WjC4PaJjdBn^G7eKo0
+I?il`iP7A7>K;DAYbE=2JF3
+R1
+R2
+w1774499845
+8D:\CE410_gemini\fc_layer.v
+FD:\CE410_gemini\fc_layer.v
+L0 3
+R3
+r1
+!s85 0
+31
+!s108 1774499850.000000
+!s107 D:\CE410_gemini\fc_layer.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:\CE410_gemini\fc_layer.v|
+!i113 1
+R5
+R6
+vmaxpool_layer
+R0
+!i10b 1
+!s100 fd]GNiX8cY7[=9ang`=aB1
+I[mS63G9G>geiokmYHME473
+R1
+R2
+w1774450655
+8D:/CE410_gemini/maxpool_layer.v
+FD:/CE410_gemini/maxpool_layer.v
+L0 3
+R3
+r1
+!s85 0
+31
+R4
+!s107 D:/CE410_gemini/maxpool_layer.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/CE410_gemini/maxpool_layer.v|
+!i113 1
+R5
+R6
+vplate_controller
+R0
+!i10b 1
+!s100 WIbZjm?cXWHO7fo4hl5Y;3
+ITI@^hFa4Ynjh@^oYbzf9D0
+R1
+R2
+w1774494608
+8D:/CE410_gemini/plate_controller.v
+FD:/CE410_gemini/plate_controller.v
+L0 3
+R3
+r1
+!s85 0
+31
+R4
+!s107 D:/CE410_gemini/plate_controller.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/CE410_gemini/plate_controller.v|
+!i113 1
+R5
+R6
+vplate_controller_tb
+R0
+!i10b 1
+!s100 NWlQOJ^KTe_iRRmODa@nO2
+I]7AffgSbQf3<mMGgUmkKG0
+R1
+R2
+w1774495814
+8D:/CE410_gemini/plate_controller_tb.v
+FD:/CE410_gemini/plate_controller_tb.v
+L0 3
+R3
+r1
+!s85 0
+31
+R4
+!s107 D:/CE410_gemini/plate_controller_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/CE410_gemini/plate_controller_tb.v|
+!i113 1
+R5
+R6
+vrelu_layer
+R0
+!i10b 1
+!s100 k=Y6OebPWjK<7UgYleK0k3
+Ic0BP@QP^?k7<n_1<J<m<63
+R1
+R2
+w1774454962
+8D:/CE410_gemini/relu_layer.v
+FD:/CE410_gemini/relu_layer.v
+L0 3
+R3
+r1
+!s85 0
+31
+R4
+!s107 D:/CE410_gemini/relu_layer.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/CE410_gemini/relu_layer.v|
+!i113 1
+R5
+R6
